@@ -1,0 +1,131 @@
+{
+  "test_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "rl": {
+    "First come, first served": {
+      "utilisation": 0.6787,
+      "gini_bookings": 0.5252,
+      "success_occasional": 0.5476,
+      "success_regular": 0.6159,
+      "success_heavy": 0.7015,
+      "abandon_rate": 0.1191,
+      "no_show_rate": 0.0484
+    },
+    "Waitlist everyone": {
+      "utilisation": 0.4687,
+      "gini_bookings": 0.3186,
+      "success_occasional": 0.5353,
+      "success_regular": 0.4121,
+      "success_heavy": 0.2665,
+      "abandon_rate": 0.4477,
+      "no_show_rate": 0.053
+    },
+    "FairPlay-RL agent": {
+      "utilisation": 0.6729,
+      "gini_bookings": 0.4723,
+      "success_occasional": 0.5719,
+      "success_regular": 0.6328,
+      "success_heavy": 0.6153,
+      "abandon_rate": 0.1525,
+      "no_show_rate": 0.0493
+    }
+  },
+  "rl_paired_diff_vs_fcfs": {
+    "utilisation": [
+      -0.0043,
+      -0.0061,
+      -0.0044,
+      -0.0066,
+      -0.0076
+    ],
+    "gini_bookings": [
+      -0.0575,
+      -0.0492,
+      -0.0406,
+      -0.0715,
+      -0.0454
+    ],
+    "success_occasional": [
+      0.0048,
+      0.0426,
+      0.0073,
+      0.0364,
+      0.0303
+    ],
+    "success_regular": [
+      0.0432,
+      -0.0011,
+      0.0253,
+      0.0264,
+      -0.0095
+    ],
+    "success_heavy": [
+      -0.0949,
+      -0.0731,
+      -0.0813,
+      -0.1219,
+      -0.0597
+    ],
+    "abandon_rate": [
+      0.0503,
+      0.0287,
+      0.0218,
+      0.0341,
+      0.0317
+    ],
+    "no_show_rate": [
+      -0.0047,
+      -0.0005,
+      0.0045,
+      0.002,
+      0.0033
+    ]
+  },
+  "anomaly": {
+    "flagged": 9.0,
+    "true_misuse": 9.0,
+    "caught": 7.4,
+    "precision": 0.8222,
+    "recall": 0.8222,
+    "recall_no_show": 0.6667,
+    "recall_block_booker": 1.0,
+    "recall_spike": 0.8
+  },
+  "peer": {
+    "Random": {
+      "hit@5": 0.0897,
+      "recall@5": 0.0348,
+      "ndcg@5": 0.0275
+    },
+    "Most active players": {
+      "hit@5": 0.0934,
+      "recall@5": 0.0352,
+      "ndcg@5": 0.0296
+    },
+    "Same sports only": {
+      "hit@5": 0.246,
+      "recall@5": 0.1023,
+      "ndcg@5": 0.0791
+    },
+    "Common friends": {
+      "hit@5": 0.7783,
+      "recall@5": 0.4676,
+      "ndcg@5": 0.4596
+    },
+    "GNN only": {
+      "hit@5": 0.7903,
+      "recall@5": 0.4999,
+      "ndcg@5": 0.5086
+    },
+    "GNN + sport similarity": {
+      "hit@5": 0.7929,
+      "recall@5": 0.5092,
+      "ndcg@5": 0.5308
+    }
+  }
+}

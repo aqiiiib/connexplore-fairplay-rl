@@ -1,0 +1,4 @@
+fairness_weight,policy,utilisation,gini_bookings,success_occasional,success_heavy,abandon_rate
+2,FairPlay-RL agent,0.672,0.4597,0.5762,0.6082,0.1695
+3,FairPlay-RL agent,0.6685,0.462,0.5754,0.6023,0.1675
+5,FairPlay-RL agent,0.6638,0.4467,0.5894,0.5809,0.1776
